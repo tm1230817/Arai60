@@ -21,3 +21,19 @@ class Solution:
 リンク配列の作成、ノード追加、削除まで学んだうえで、本問題に戻ってきたら問題の理解はできた。
 
 Step1ではテストケースを通過するコードを作成できず、ほかの方のコードを確認後に実装した。
+
+
+
+Step3
+
+class Solution:
+    def hasCycle(self, head: Optional[ListNode]) -> bool:
+        visited_nodes = set()
+        node = head
+
+        while node is not None:
+            if node in visited_nodes:
+                return True
+            visited_nodes.add(node)
+            node = node.next
+        return False
